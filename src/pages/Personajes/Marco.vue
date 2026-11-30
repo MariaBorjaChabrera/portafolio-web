@@ -1,11 +1,9 @@
 <script setup lang="ts">
-import Button from '@/components/ui/button/Button.vue';
-
 
 </script>
 <template>
-     
-    <section class="flex flex-col lg:flex-row lg:justify-between items-center w-full max-w-page md:mx-auto my-8 gap-8 px-5 md:px-20">
+
+    <div class="flex flex-col lg:flex-row lg:justify-between items-center w-full max-w-page md:mx-auto my-8 gap-8 px-5 md:px-20">
         <figure>
             <img
                 class="object-contain h-full w-auto"
@@ -27,7 +25,7 @@ import Button from '@/components/ui/button/Button.vue';
                 En 1874 se organiza la primera exhibición de un grupo de jóvenes pintores, en la "Société Anonyme Coopérative des Artistes, Peintres, Sculpteurs, Graveurs", París. En esta exhibición el estilo artístico impresionista se nombra por la famosa obra de arte “Impresión” (1874), de Claude Monet.
             </p>
         </div>
-    </section>
+    </div>
  
     
 </template>

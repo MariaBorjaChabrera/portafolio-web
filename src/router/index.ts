@@ -2,10 +2,10 @@ import Home from "@/pages/home/Home.vue";
 import Lugares from "@/pages/Lugares/Lugares.vue";
 import Proceso from "@/pages/Proceso/Proceso.vue";
 import { createRouter, createWebHashHistory } from "vue-router";
-import Layout from "@/pages/Personajes/Layout.vue";
-import Cuadros from "@/pages/Personajes/Cuadros.vue";
-import Marco from "@/pages/Personajes/Marco.vue";
-import Circa from "@/pages/Personajes/Circa.vue";
+import PersonajesLayout from "@/pages/Personajes/Layout.vue";
+import PersonajesAbout from "@/pages/Personajes/Marco.vue";
+import PersonajesGallery from "@/pages/Personajes/Cuadros.vue";
+import PersonajesDetail from "@/pages/Personajes/Circa.vue";
 
 
 export const router = createRouter({
@@ -29,41 +29,28 @@ export const router = createRouter({
     },
     {
       path: '/personajes',
+      name: 'personajes',
+      component: PersonajesLayout,
       children: [
         {
           path: '',
-          name: 'personajes',
-          component: Marco
+          redirect: '/personajes/about'
         },
         {
             path: 'about',
-            component: Layout, //Circa
-            children: [
-              {
-                path: '',
-                name: 'personajes-about',
-                component: Marco
-              }
-            ]
+            component: PersonajesAbout 
         },
         {
           path: 'gallery',
-          component: Layout,
-          children: [
+          component: PersonajesGallery
+        },
             {
-              path: '',
-              name: 'personajes-gallery',
-              component: Cuadros
-            },
-            {
-              path: ':id',
-              name: 'cuadros-about',
-              component: Circa
+              path: 'gallery/:id',
+              component: PersonajesDetail
             }
           ]
-        }
-      ]
-    },
+        },
+            
     {
       path: '/:patchMatch(.*)',
       redirect: '/'

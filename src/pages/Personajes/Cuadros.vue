@@ -31,7 +31,7 @@ const paginaNumero: number[] = [...Array(totalPaginas)].map((_, i) => i + 1)
 </script>
 
 <template>
-    <div class="flex flex-col items-center gap-8 w-full max-w-page my-8 mx-auto ">
+    <div class="flex flex-col items-center gap-8 w-full max-w-page my-8 mx-auto bg-amber-100">
         <div class="text-center">
             <h1 class="font-bold text-xl lg:text-5xl mb-5">
             Información sobre los cuadros de Sorolla
@@ -41,7 +41,7 @@ const paginaNumero: number[] = [...Array(totalPaginas)].map((_, i) => i + 1)
     
     <div class="grid grid-cols-2 md:grid-cols-3 gap-8 mx-auto">
         <Card 
-            class="cursor-pointer w-55 h-60 hover:bg-sky-900 hover:text-white transition-colors border-white"
+            class="cursor-pointer w-55 h-60 hover:bg-white hover:text-sky-900 transition-colors border-white"
             v-for="character in listaCuadros"
             :key="character.id">
             <CardContent
