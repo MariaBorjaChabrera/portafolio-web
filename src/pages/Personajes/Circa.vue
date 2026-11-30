@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router';
 import { characters, type Character } from './data';
 
 
+
 const route = useRoute()
 
 const character = ref<Character | undefined>(
@@ -17,7 +18,12 @@ const character = ref<Character | undefined>(
 	v-if="character"
  > 
  <div>
-	<h1 class="titulus-quote"> 
+	
+	<figure class="figure-quote">
+    <img :src="`/imagenes/cuadros/${ character.imagen }`" alt="" />
+    </figure>
+	
+	<h1 class="titulus-quote " > 
 		{{character.nombre}}
 	</h1>
 
@@ -32,9 +38,7 @@ const character = ref<Character | undefined>(
 	</div>
     </div>
 
-    <figure class="figure-quote">
-    <img :src="`/imagenes/cuadros/${ character.imagen }`" alt="" />
-    </figure>
+    
  </div>
 </template>
    
@@ -43,5 +47,8 @@ const character = ref<Character | undefined>(
 
 
 <style scoped>
-	
+
+	.titulus-quote{
+		font-family: "Original Surfer", sans-serif;
+	}
 </style>

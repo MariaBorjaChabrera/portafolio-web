@@ -129,3 +129,15 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+@font-face {
+  font-family: "Original Surfer";
+  src: url("./fonts/OriginalSurfer-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Original Surfer", cursive, sans-serif;
+}
