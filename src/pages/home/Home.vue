@@ -6,15 +6,16 @@ import { RouterLink } from 'vue-router'
 
 <template>
   <div class="fondo-home">
-     <section class="bg-amber-100 min-h-[85svh] w-full text-amber-950 font-bold text-center flex flex-col md:min-h-screen md:flex-row">
-    <header class="titulo flex min-h-[40vh] flex-col items-center justify-center gap-4 px-5 py-10 sm:px-8 md:min-h-screen md:w-2/5 md:gap-6 lg:px-12">
+     <section class="flex min-h-[85svh] w-full flex-col text-center text-amber-950 font-bold  md:min-h-screen md:flex-row">
+    <header class="titulo flex min-h-[35vh] flex-col items-center justify-center gap-4 px-5 py-10 sm:px-8 md:min-h-screen md:w-2/5 md:gap-6 lg:px-12">
       <h1 class="text-4xl leading-tight">Joaquin Sorolla y Batista</h1> 
       <p class="text-base sm:text-lg lg:text-xl">El pintor de la luz del Mediterráneo</p>
     </header>
       <div id="titulo-sorolla" class=" titulo-img min-h-[40vh] md:min-h-scree md:flex-1"></div>
       </section>
 <main class=" bg-amber-100 text-amber-950">
-  <section class="mx-auto max-w-3xl px-5 py-12 text-center sm:px-8 sm:py-16 lg:py-20">
+  <section class="px-5 py-2 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+  <div class="mx-auto w-full max-w-3xl rounded-2xl bg-white px-5 py-8 text-center shadow-md sm:px-8 sm:py-10">
     <h2 class="text-2xl font-bold sm:text-3xl">Una mirada a la luz</h2>
       <p class="mt-4 text-base leading-relaxed text-amber-950 sm:text-lg">
         Sorolla empieza su aprendizaje en la escuela de artesanos de Valencia en 1876, y tres años más tarde continuará su
@@ -24,6 +25,7 @@ import { RouterLink } from 'vue-router'
         desde el principio la luz, el natural. Sorolla recorrerá un largo camino, no siempre recto, hasta lograr el dominio de la luz que conseguirá en la plenitud de su carrera, pero lo cierto es que era un camino trazado. La luz y el natural serán los fundamentos principales de su pintura. 
 
       </p>
+    </div>
   </section>
   <div class="enlaces-inicio mx-auto flex w-full max-w-7xl flex-col gap-6 px-4 py-8 sm:gap-8 sm:px-8 lg:gap-10 lg:px-12 lg:py-12">
     <div class="fila-imagen fondo-pintando">
@@ -123,8 +125,8 @@ import { RouterLink } from 'vue-router'
 .enlace-imagen{
   position: relative;
   display: block;
-  width: min(85%, 32rem);
-  aspect-ratio: 1 / 1;
+  width: min(100%, 32rem);
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   background: #451a03;
   transform-origin: left center;
@@ -215,7 +217,7 @@ import { RouterLink } from 'vue-router'
 
 @media (min-width: 768px) {
   .enlace-imagen{
-    width: min(82%, 36rem);
+    width: min(68%, 36rem);
     aspect-ratio:3 / 2;
   }
 

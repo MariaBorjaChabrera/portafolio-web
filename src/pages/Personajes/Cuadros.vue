@@ -31,17 +31,17 @@ const paginaNumero: number[] = [...Array(totalPaginas)].map((_, i) => i + 1)
 </script>
 
 <template>
-    <div class="flex flex-col items-center gap-8 w-full max-w-page my-8 mx-auto bg-amber-100">
+    <div class="bg-amber-100 mx-auto my-8 flexw-full max-w-7xl flex-col items-center gap-6 px-4 sm:gap-8 sm:px-8 lg:px-12">
         <div class="text-center">
-            <h1 class="font-bold text-xl lg:text-5xl mb-5">
+            <h1 class="mb-4 text-2xl font-bold sm:text-3xl lg:text-5xl">
             Información sobre los cuadros de Sorolla
             </h1> 
-            <p class="mb-5">Haz Click en tu cuadro favorito para descubrirlo</p>
+            <p class="mb-2 text-sm sm:text-base">Haz Click en tu cuadro favorito para descubrirlo</p>
         </div>
     
-    <div class="grid grid-cols-2 md:grid-cols-3 gap-8 mx-auto">
+    <div class="grid w-full grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-6 md:grid-cols-3 lg:gap-8">
         <Card 
-            class="cursor-pointer w-55 h-60 hover:bg-white hover:text-sky-900 transition-colors border-white"
+            class="mx-auto w-full max-w-xs cursor-pointer overflow-hidden rounded-lg border border-amber-900 bg-white transition-colors hover:bg-sky-200 hover:text-sky-900"
             v-for="character in listaCuadros"
             :key="character.id">
             <CardContent
@@ -77,7 +77,7 @@ const paginaNumero: number[] = [...Array(totalPaginas)].map((_, i) => i + 1)
             <button
                 @click="paginaSiguiente"
                 :disabled="nuncPagina === totalPaginas"
-                class="px-4 py-2 rounded-md font-medium transition-colors bg-simpsons-yellow hover:bg-simpsons-red hover:text-white disabled:opacity-50 disabled:cursor-not-allowed"
+                class="rounded-md font-medium transition-colors bg-simpsons-yellow hover:bg-simpsons-red hover:text-white disabled:opacity-50 disabled:cursor-not-allowed"
             >
                 Siguiente
             </button>

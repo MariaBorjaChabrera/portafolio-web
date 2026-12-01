@@ -88,17 +88,16 @@ const restablecerZoom = (event: MouseEvent) => {
 
 	.detalle-contenido {
 		display: flex;
-		align-items: flex-start;
-		gap: 2rem;
+		flex-direction:column;
+		align-items: center;
+		gap: 1.5rem;
 	}
 
 	.detalle-texto {
-		flex: 1;
-		padding-top: 0.5rem;
+		width: 100%;
 	}
 
 	.cuadro-detalle-imagen {
-		flex: 1 1 60%;
 		width: min(100%, 40rem);
 		aspect-ratio: 4 / 3;
 		overflow: hidden;

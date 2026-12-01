@@ -166,7 +166,7 @@ export const characters: Character [] =[
     },
     {
         id:22,
-        nombre:'Las grupas.',
+        nombre:'Cosiendo la vela.',
         imagen:'vela.jpg',
         ficha: '1896, óleo sobre lienzo, (220cm X 302cm)',
         descripcion:'Muestra a un grupo de personas trabajando sobre una gran vela blanca al aire libre, en un patio o espacio ajardinado con vegetación. La vela ocupa gran parte de la composición y actúa como superficie donde Sorolla capta reflejos, sombras y matices blancos, cremas y azules en contraste con el verde de las plantas.'

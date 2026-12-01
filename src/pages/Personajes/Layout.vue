@@ -38,8 +38,11 @@ import Button from '@/components/ui/button/Button.vue';
         <main>
             <RouterView />
         </main>
-        <footer class="bg-sky-800 text-center py-6">
-        <h1>Esta página no es oficial (pero esta hecha con mucho cariño)</h1>
+        <footer class="bg-sky-800 text-center text-white py-6">
+        <h1>Esta página no es oficial (pero esta hecha con mucho cariño)
+        <p>Toda la información que aparece en esta página es de carácter informativo</p>
+        <p>Información Recopilada por: El Ministerio de Cultura, fundación Bancaja y museos</p>
+        </h1>
         </footer>
         
     </div>
