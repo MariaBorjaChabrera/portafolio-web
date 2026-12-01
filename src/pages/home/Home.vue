@@ -1,19 +1,31 @@
 <script setup lang="ts">
+
 import { RouterLink } from 'vue-router'
 
 </script>
 
 <template>
   <div class="fondo-home">
-     <section class="bg-amber-100 min-h-screen w-full text-amber-950 font-bold text-center flex flex-col md:flex-row">
-    <header class="titulo flex min-h-[40vh] flex-col items-center justify-center gap-6 py-10 md:min-h-screen md:w-2/5">
-      <h1 class="text-4xl original-surfer-regular">Joaquin Sorolla y Batista</h1> 
-      <p>El pintor de la luz del Mediterráneo</p>
+     <section class="bg-amber-100 min-h-[85svh] w-full text-amber-950 font-bold text-center flex flex-col md:min-h-screen md:flex-row">
+    <header class="titulo flex min-h-[40vh] flex-col items-center justify-center gap-4 px-5 py-10 sm:px-8 md:min-h-screen md:w-2/5 md:gap-6 lg:px-12">
+      <h1 class="text-4xl leading-tight">Joaquin Sorolla y Batista</h1> 
+      <p class="text-base sm:text-lg lg:text-xl">El pintor de la luz del Mediterráneo</p>
     </header>
-      <div id="titulo-sorolla" class=" titulo-img md:flex-1"></div>
+      <div id="titulo-sorolla" class=" titulo-img min-h-[40vh] md:min-h-scree md:flex-1"></div>
       </section>
- <main class=" bg-amber-100 text-amber-950">
- <div class="enlaces-inicio flex w-full flex-col gap-6 px-[5vw] py-8">
+<main class=" bg-amber-100 text-amber-950">
+  <section class="mx-auto max-w-3xl px-5 py-12 text-center sm:px-8 sm:py-16 lg:py-20">
+    <h2 class="text-2xl font-bold sm:text-3xl">Una mirada a la luz</h2>
+      <p class="mt-4 text-base leading-relaxed text-amber-950 sm:text-lg">
+        Sorolla empieza su aprendizaje en la escuela de artesanos de Valencia en 1876, y tres años más tarde continuará su
+        formación en la Academia de Bellas Artes, dependiente de la Real Academia de San Carlos, en 1879. Cecilio Plá
+        (1860-1934), compañero de estudios de Joaquín Sorolla en aquel periodo, cuenta cómo cuando todos entraban en
+        clase, Sorolla venía ya de pintar paisajes en las afueras de Valencia:7
+        desde el principio la luz, el natural. Sorolla recorrerá un largo camino, no siempre recto, hasta lograr el dominio de la luz que conseguirá en la plenitud de su carrera, pero lo cierto es que era un camino trazado. La luz y el natural serán los fundamentos principales de su pintura. 
+
+      </p>
+  </section>
+  <div class="enlaces-inicio mx-auto flex w-full max-w-7xl flex-col gap-6 px-4 py-8 sm:gap-8 sm:px-8 lg:gap-10 lg:px-12 lg:py-12">
     <div class="fila-imagen fondo-pintando">
         <RouterLink to="/proceso" class="enlace-imagen">
           <img src="/imagenes/cuadros/sorollapintando.jpg" alt="Sorolla Pintando"/>
@@ -21,23 +33,21 @@ import { RouterLink } from 'vue-router'
         </RouterLink>
     </div>
         
-       
-
-      <div class="fila-imagen fondo-lugares">
+    <div class="fila-imagen fondo-lugares">
         <RouterLink to="/lugares" class="enlace-imagen">
           <img src="/imagenes/cuadros/casasorolla.jpg" alt="Casa de Sorolla "/>
           <span>Lugares</span>
         </RouterLink>
     </div>
 
-      <div class="fila-imagen fondo-personajes">
+    <div class="fila-imagen fondo-personajes">
         <RouterLink to="/personajes" class="enlace-imagen">
           <img src="/imagenes/cuadros/cuadros.jpg" alt="Cuadros de Sorolla"/>
           <span>Cuadros</span>
         </RouterLink>
     </div>
-    </div>
-  </main>
+  </div>
+</main>
   <footer class="w-full bg-cyan-800 text-amber-950 py-12">
     <div class="flex flex-col md:flex-row md:justify-around gap-6 max-w-2xl mx-auto">
       <div class="space-y-4 text-center md:text-left">
@@ -196,10 +206,23 @@ import { RouterLink } from 'vue-router'
   min-height: 60vh;
 }
 
-@media (min-width: 768px) {
-  .titulo-img{
-    min-height: 100vh;
+@media (min-width: 640px) {
+  .enlace-imagen{
+    width: min(82%, 34rem);
+    aspect-ratio:4 / 3;
   }
+}
+
+@media (min-width: 768px) {
+  .enlace-imagen{
+    width: min(82%, 36rem);
+    aspect-ratio:3 / 2;
+  }
+
+
+.titulo-img {
+  background-position: center;
+}
 }
 
 
