@@ -85,7 +85,7 @@ const bajarA = (seccion: 'proceso' | 'lugares' | 'cuadros') => {
             
             <p class="flex items-center gap-2 justify-center md:justify-strat">
             <Phone class="w-4 h-4"/>
-            +34 123-456-789
+            Trabajo de la asignatura de Programación Web
             </p>
 
             <p class="flex items-center gap-2 justify-center md:justify-strat">
