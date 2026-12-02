@@ -2,16 +2,43 @@
 
 import { RouterLink } from 'vue-router'
 
+const bajarA = (seccion: 'proceso' | 'lugares' | 'cuadros') => {
+  document.getElementById(seccion)?.scrollIntoView({ behavior: 'smooth' })
+}
+
 </script>
 
 <template>
   <div class="fondo-home">
      <section class="flex min-h-[85svh] w-full flex-col text-center text-amber-950 font-bold  md:min-h-screen md:flex-row">
-    <header class="titulo flex min-h-[35vh] flex-col items-center justify-center gap-4 px-5 py-10 sm:px-8 md:min-h-screen md:w-2/5 md:gap-6 lg:px-12">
-      <h1 class="text-4xl leading-tight">Joaquin Sorolla y Batista</h1> 
-      <p class="text-base sm:text-lg lg:text-xl">El pintor de la luz del Mediterráneo</p>
-    </header>
-      <div id="titulo-sorolla" class=" titulo-img min-h-[40vh] md:min-h-scree md:flex-1"></div>
+      <header class="titulo flex min-h-[35vh] flex-col items-center justify-center gap-4 px-5 py-10 sm:px-8 md:min-h-screen md:w-2/5 md:gap-6 lg:px-12">
+        <h1 class="text-4xl leading-tight">Joaquin Sorolla y Batista</h1> 
+        <p class="text-base sm:text-lg lg:text-xl">El pintor de la luz del Mediterráneo</p>
+        <nav aria-label="Deslizar secciones" class="mt-2 flex flex-wrap justify-center gap-2">
+          <a
+            href="#proceso"
+            @click.prevent="bajarA('proceso')"
+            class="inline-flex items-center gap-2 rounded-full bg-amber-950 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-amber-700 sm:text-base"
+          >
+            Proceso
+          </a>
+          <a
+            href="#lugares"
+            @click.prevent="bajarA('lugares')"
+            class="inline-flex items-center gap-2 rounded-full bg-amber-950 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-amber-700 sm:text-base"
+          >
+            Lugares
+          </a>
+          <a
+            href="#cuadros"
+            @click.prevent="bajarA('cuadros')"
+            class="inline-flex items-center gap-2 rounded-full bg-amber-950 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-amber-700 sm:text-base"
+          >
+            Cuadros
+          </a>
+        </nav>
+      </header>
+      <div id="titulo-sorolla" class=" titulo-img min-h-[40vh] md:min-h-screen md:flex-1"></div>
       </section>
 <main class=" bg-amber-100 text-amber-950">
   <section class="px-5 py-2 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
@@ -28,22 +55,22 @@ import { RouterLink } from 'vue-router'
     </div>
   </section>
   <div class="enlaces-inicio mx-auto flex w-full max-w-7xl flex-col gap-6 px-4 py-8 sm:gap-8 sm:px-8 lg:gap-10 lg:px-12 lg:py-12">
-    <div class="fila-imagen fondo-pintando">
+    <div id="proceso" class="fila-imagen fondo-pintando">
         <RouterLink to="/proceso" class="enlace-imagen">
           <img src="/imagenes/cuadros/sorollapintando.jpg" alt="Sorolla Pintando"/>
           <span>Proceso</span>
         </RouterLink>
     </div>
         
-    <div class="fila-imagen fondo-lugares">
+    <div id="lugares" class="fila-imagen fondo-lugares">
         <RouterLink to="/lugares" class="enlace-imagen">
           <img src="/imagenes/cuadros/casasorolla.jpg" alt="Casa de Sorolla "/>
           <span>Lugares</span>
         </RouterLink>
     </div>
 
-    <div class="fila-imagen fondo-personajes">
-        <RouterLink to="/personajes" class="enlace-imagen">
+    <div id="cuadros" class="fila-imagen fondo-personajes">
+        <RouterLink to="/cuadros" class="enlace-imagen">
           <img src="/imagenes/cuadros/cuadros.jpg" alt="Cuadros de Sorolla"/>
           <span>Cuadros</span>
         </RouterLink>
@@ -53,7 +80,7 @@ import { RouterLink } from 'vue-router'
   <footer class="w-full bg-cyan-800 text-amber-950 py-12">
     <div class="flex flex-col md:flex-row md:justify-around gap-6 max-w-2xl mx-auto">
       <div class="space-y-4 text-center md:text-left">
-        <h3 class="text-xl text-white">Información de Contacto</h3>
+        <h3 class="text-xl text-white">Página de Sorolla no oficial</h3>
           <div class="space-y-2">
             
             <p class="flex items-center gap-2 justify-center md:justify-strat">
@@ -78,6 +105,10 @@ import { RouterLink } from 'vue-router'
 
 
 <style scoped>
+
+:global(html){
+  font-family: Arial, Helvetica, sans-serif;
+}
 
 .sorolla {
   font-family: Arial, Helvetica, sans-serif;
